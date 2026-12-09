@@ -37,6 +37,21 @@
   }
   section h2 { margin: 0 0 8px; font-size: 18px; }
   .empty { color: var(--muted); font-size: 14px; margin: 0; }
+  .facts { margin: 0; display: grid; grid-template-columns: max-content 1fr; gap: 6px 16px; font-size: 15px; }
+  .facts dt { color: var(--muted); }
+  .facts dd { margin: 0; }
+  .flight { border-top: 1px solid var(--line); padding: 12px 0; }
+  .flight:first-of-type { border-top: 0; padding-top: 0; }
+  .flight:last-of-type { padding-bottom: 0; }
+  .flight .when { color: var(--muted); font-size: 13px; }
+  .flight .route { font-size: 17px; font-weight: 600; font-variant-numeric: tabular-nums; }
+  .flight .meta { color: var(--muted); font-size: 13px; }
+  .days { list-style: none; margin: 0; padding: 0; }
+  .days li { display: grid; grid-template-columns: 92px 1fr; gap: 12px; padding: 10px 0; border-top: 1px solid var(--line); font-size: 15px; }
+  .days li:first-child { border-top: 0; padding-top: 0; }
+  .days li:last-child { padding-bottom: 0; }
+  .days .d { color: var(--muted); font-variant-numeric: tabular-nums; }
+  .note { color: var(--muted); font-size: 13px; margin: 12px 0 0; }
   .badge {
     display: inline-block; padding: 2px 8px; border-radius: 6px;
     background: var(--accent-soft); color: var(--accent); font-size: 12px; font-weight: 600;
@@ -60,11 +75,49 @@
       <a href="#check">준비물</a>
     </nav>
 
-    <section id="overview"><h2>개요</h2><p class="empty">여행 날짜와 인원을 정하면 채웁니다.</p></section>
-    <section id="schedule"><h2>일정</h2><p class="empty">날짜별 일정이 들어갈 자리입니다.</p></section>
-    <section id="stay"><h2>숙소</h2><p class="empty">숙소 후보와 확정 숙소가 들어갈 자리입니다.</p></section>
+    <section id="overview">
+      <h2>개요</h2>
+      <dl class="facts">
+        <dt>기간</dt><dd>2027년 1월 15일(금) – 19일(화) · 4박 5일</dd>
+        <dt>인원</dt><dd>2명 · 호호, 슛돌</dd>
+        <dt>항공</dt><dd>대한항공 · 인천(ICN) ↔ 나고야 주부(NGO)</dd>
+        <dt>숙소</dt><dd>나고야 도큐 호텔 (Nagoya Tokyu Hotel)</dd>
+      </dl>
+    </section>
+    <section id="schedule">
+      <h2>일정</h2>
+      <ul class="days">
+        <li><span class="d">1/15 (금)</span><span>20:40 나고야 도착 → 호텔 체크인. 늦은 저녁만 가능</span></li>
+        <li><span class="d">1/16 (토)</span><span class="empty">종일 · 미정</span></li>
+        <li><span class="d">1/17 (일)</span><span class="empty">종일 · 미정</span></li>
+        <li><span class="d">1/18 (월)</span><span class="empty">종일 · 미정</span></li>
+        <li><span class="d">1/19 (화)</span><span>이른 아침 체크아웃 → 09:00 나고야 출발 → 11:05 인천 도착</span></li>
+      </ul>
+      <p class="note">실제로 돌아다닐 수 있는 날은 16–18일 사흘입니다.</p>
+    </section>
+    <section id="stay">
+      <h2>숙소</h2>
+      <dl class="facts">
+        <dt>호텔</dt><dd>나고야 도큐 호텔 (Nagoya Tokyu Hotel)</dd>
+        <dt>위치</dt><dd>사카에(栄) 지역</dd>
+        <dt>숙박</dt><dd>1/15 – 1/19 · 4박</dd>
+      </dl>
+    </section>
     <section id="food"><h2>맛집</h2><p class="empty">가고 싶은 곳을 모아 둡니다.</p></section>
-    <section id="move"><h2>교통</h2><p class="empty">공항 이동과 시내 교통편이 들어갈 자리입니다.</p></section>
+    <section id="move">
+      <h2>교통</h2>
+      <div class="flight">
+        <div class="when">가는 편 · 1월 15일(금)</div>
+        <div class="route">18:50 인천 T2 → 20:40 나고야 T1</div>
+        <div class="meta">KE749 · A350-900 · 일반석 · 1시간 50분</div>
+      </div>
+      <div class="flight">
+        <div class="when">오는 편 · 1월 19일(화)</div>
+        <div class="route">09:00 나고야 T1 → 11:05 인천 T2</div>
+        <div class="meta">KE750 · A350-900 · 일반석 · 2시간 5분</div>
+      </div>
+      <p class="note">공항 ↔ 호텔 이동편과 시내 교통은 정리 예정입니다.</p>
+    </section>
     <section id="check"><h2>준비물</h2><p class="empty">출발 전 체크리스트가 들어갈 자리입니다.</p></section>
   </div>
 </body>
